@@ -1,0 +1,1 @@
+All PNGs use a 320x240 transparent canvas. Sheep height is normalized to 175 px (or fitted within max width), centered.\nImport into Godot and replace the corresponding SpriteFrames images. Walk frames are separate; jump and dazed currently have one frame each.\n
